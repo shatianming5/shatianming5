@@ -4,7 +4,7 @@
 
 Research Engineer / Scientist focused on **LLM Post-Training & Agentic RL** — building forkable agent runtimes, state-faithful SFT pipelines, verifiable container environments, and evaluation benchmarks.
 
-🌐 **[Personal Homepage](https://shatianming5.github.io/)** &nbsp;·&nbsp; 🎓 **[Google Scholar](https://scholar.google.com/citations?user=FQNrxf0AAAAJ)** &nbsp;·&nbsp; 📫 **[Tianming.Sha@stonybrook.edu](mailto:Tianming.Sha@stonybrook.edu)**
+🌐 **[Personal Homepage](https://shatianming5.github.io/)** &nbsp;·&nbsp; 🎓 **[Google Scholar](https://scholar.google.com/citations?user=FQNrxf0AAAAJ)** &nbsp;·&nbsp; 𝕏 **[X (@shatianmin20008)](https://x.com/shatianmin20008)** &nbsp;·&nbsp; 🤗 **[HuggingFace](https://huggingface.co/Tommysha)** &nbsp;·&nbsp; 📫 **[Tianming.Sha@stonybrook.edu](mailto:Tianming.Sha@stonybrook.edu)**
 
 #### 🔬 Current & Recent Research
 - **[Octopus](https://github.com/shatianming5/octopus)** *([Project Page](https://shatianming5.github.io/octopus/) · [Tech Report](https://shatianming5.github.io/octopus/assets/Octopus.pdf) · [🤗 Env & Corpus](https://huggingface.co/datasets/Tommysha/octopus-train))*: GPU-resident execution DAG (`89.6%` KV hit rate), hijack-free zero-copy KV mounts (`21×` lower hijack), and 1D packed `DAG-GRPO` — lifting **Qwen3.5-4B** (BM25) to **49.6%** on BrowseComp-Plus (**+17.5 pts**), surpassing dense-retrieval agents up to **250×** larger
